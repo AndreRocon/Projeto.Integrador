@@ -1,0 +1,23 @@
+identificação
+↓
+login-e-cadastro
+↓
+vendedor:
+    página inicial com as opções:
+        - adicionar produtos
+        - editar produtos
+        - excluir produtos
+        - controle de estoque
+        - alertas de baixa quantidade 
+        - visualização de estatísticas
+cliente:
+    página inicial com:
+        - vendedores (pode ordenar por relevância, recente e destaque)
+        - categorias de vendedores
+        - ao clicar no vendedor X:
+            página do vendedor X (informações e produtos)
+            - ao clicar no produto X:
+                página do produto
+        - carrinho
+        - ao clicar no carrinho:
+            página do carrinho

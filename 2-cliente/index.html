@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página do Cliente</title>
+    <link rel="stylesheet" href="../global2.css">
+    <link rel="stylesheet" href="cliente.css">
+</head>
+
+<body>
+    <header>
+        <ul>
+            <li class="logo"></li>
+            <li><input type="text" placeholder="Pão frânces..."></li>
+            <li class="carrinho"></li>
+        </ul>
+    </header>
+    <main>
+        <div class="area-vendedores">
+            <div class="top-area-vendedores">
+                <h3>Vendedores</h3>
+                <div>
+                    <input type="button" value="Relevância" id="btRelevancia">
+                    <input type="button" value="Recente" id="btRecente">
+                </div>
+            </div>
+            <div id="area-lojas">
+
+            </div>
+            <div id="categorias-area">
+                <h1>Categorias</h1>
+                <hr>
+                <fieldset id="categorias-vendedores">
+
+                </fieldset>
+            </div>
+        </div>
+    </main>
+
+    <script src="../comerciantes.js"></script>
+    <script src="elementos.js"></script>
+    <script src="ordenar.js"></script>
+</body>
+
+</html>

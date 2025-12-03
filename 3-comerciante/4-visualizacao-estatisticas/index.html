@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adicionar produtos</title>
+    <link rel="stylesheet" href="../../global2.css">
+    <link rel="stylesheet" href="../4-visualizacao-estatisticas/visu-estatisticas.css">
+</head>
+
+<body>
+    <header>
+
+    </header>
+
+    <main>
+        <div id="menu-lateral"></div>
+        <div id="area-central">
+            <h1>Visualização de Estatísticas</h1>
+            <div class="div-grafico">
+                <h2>Número de visualizações de cada produto (último mês)</h2>
+                <canvas id="grafico" class="grafico"></canvas>
+            </div>
+            <div class="div-grafico">
+                <h2>Quantas vezes o simulador de compra foi utilizado para cada produto (último mês)</h2>
+                <canvas id="grafico2" class="grafico"></canvas>
+            </div>
+        </div>
+    </main>
+
+    <script src="../../comerciantes.js"></script>
+    <script src="../elementos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script type="module" src="visu-graficos.js"></script>
+</body>
+
+</html>

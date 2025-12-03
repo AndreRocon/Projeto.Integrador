@@ -1,0 +1,35 @@
+main {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: space-around;
+    gap: 20px;
+}
+
+#menu-alertas {
+    max-width: 50vw;
+}
+
+#menu-alertas h1 {
+    font-size: 2em;
+    margin-bottom: 10px;
+}
+
+.hide {
+    display: none;
+}
+
+input[type="number"] {
+    margin-top: 10px;
+    padding: 5px;
+    font-size: 1em;
+    width: 100px;
+}
+
+@media(max-width: 540px) {
+    main {
+        flex-direction: column;
+        align-items: center;
+
+    }
+}
